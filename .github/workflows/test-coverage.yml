@@ -52,7 +52,7 @@ jobs:
     - id: prepare-config-settings
       name: >-
         Build Plugin parameters
-      uses: msftcangoblowm/drain-swamp-action@1.0.5
+      uses: msftcangoblowm/drain-swamp-action@1.0.6
       with:
         plugin_parameters: '{"set-lock": "${{ vars.DRAINSWAMP_SET_LOCK }}", "kind": "current"}'
         checkout: true
