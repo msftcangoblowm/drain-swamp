@@ -55,7 +55,7 @@ jobs:
         python-version: ${{ matrix.python-version }}
 
     - name: Install ${{ matrix.python-version }} with deadsnakes
-      uses: deadsnakes/action@a27cdb46e22418cf2e20e2a82d93eb2f4a351655
+      uses: deadsnakes/action@11a9601dbaa2fb9b92fd07b201c3fc8f48c85915
       if: ${{ ! startsWith(matrix.python-version, 'pypy-') }}
       with:
         python-version: ${{ matrix.python-version }}
