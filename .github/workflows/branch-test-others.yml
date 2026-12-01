@@ -119,6 +119,6 @@ jobs:
 
     steps:
     - name: Decide whether the needed jobs succeeded or failed
-      uses: re-actors/alls-green@e68df088d4e9ee6bc36b8ea7deacf96161902d2a
+      uses: re-actors/alls-green@59b8c894aaf4ad8e5b606a058e29494686541b18
       with:
         jobs: ${{ toJSON(needs) }}
