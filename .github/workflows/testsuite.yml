@@ -155,6 +155,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - name: Decide whether the needed jobs succeeded or failed
-      uses: re-actors/alls-green@e68df088d4e9ee6bc36b8ea7deacf96161902d2a
+      uses: re-actors/alls-green@77444515f1125484a82cba88a114635bbd65a486
       with:
         jobs: ${{ toJSON(needs) }}
